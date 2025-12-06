@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="so">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tailwind Calculator</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="min-h-screen flex items-center justify-center bg-gray-400">
+
+  <div class="bg-black text-white w-[300px] h-[400px] p-6 rounded-[20px] shadow-2xl">
+
+    <!-- Display -->
+    <div id="display" class="w-full bg-gray-100 rounded-2xl py-6 px-4 text-right text-4xl text-gray-700 shadow-inner mb-6">0</div>
+
+    <!-- Buttons -->
+    <div class="grid grid-cols-4 gap-4">
+
+      <!-- Row 1 -->
+      <button class="btn bg-red-400 text-white" onclick="clearAll()">CLR</button>
+      <button class="btn bg-orange-400 text-white" onclick="delChar()">DEL</button>
+      <button class="btn bg-gray-500" onclick="append('%')">%</button>
+      <button class="btn bg-blue-400 text-white" onclick="append('/')">÷</button>
+
+      <!-- Row 2 -->
+      <button class="btn " onclick="append('7')">7</button>
+      <button class="btn" onclick="append('8')">8</button>
+      <button class="btn" onclick="append('9')">9</button>
+      <button class="btn bg-blue-400 text-white" onclick="append('*')">×</button>
+
+      <!-- Row 3 -->
+      <button class="btn" onclick="append('4')">4</button>
+      <button class="btn" onclick="append('5')">5</button>
+      <button class="btn" onclick="append('6')">6</button>
+      <button class="btn bg-blue-400 text-white" onclick="append('-')">−</button>
+
+      <!-- Row 4 -->
+      <button class="btn" onclick="append('1')">1</button>
+      <button class="btn" onclick="append('2')">2</button>
+      <button class="btn" onclick="append('3')">3</button>
+      <button class="btn bg-blue-400 text-white" onclick="append('+')">+</button>
+
+      <!-- Row 5 -->
+      <button class="btn" onclick="append('.')">.</button>
+      <button class="btn" onclick="append('0')">0</button>
+
+      <!-- Equal Button -->
+      <button class="col-span-2 bg-green-500 text-white text-2xl font-semibold rounded-2xl py-3 shadow-xl active:scale-95" onclick="calculate()">=</button>
+
+    </div>
+  </div>
+
+  <script src="main.js">
+
+  </script>
+
+</body>
+</html>
